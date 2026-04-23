@@ -1,0 +1,90 @@
+[
+  {
+    "id": 1,
+    "name": "Tas Selempang Elegan",
+    "price": 36000,
+    "category": "Selempang",
+    "image": "assets/img/tas1.jpg",
+    "description": "Tas elegan untuk hangout."
+  },
+  {
+    "id": 2,
+    "name": "Tote Bag Korea Style",
+    "price": 25000,
+    "category": "Tote Bag",
+    "image": "assets/img/tas2.jpg",
+    "description": "Simple dan aesthetic."
+  },
+  {
+    "id": 3,
+    "name": "Mini Sling Bag",
+    "price": 47000,
+    "category": "Mini Bag",
+    "image": "assets/img/tas3.jpg",
+    "description": "Kecil dan lucu."
+  },
+  {
+    "id": 4,
+    "name": "Tas Wanita Premium Leather",
+    "price": 41000,
+    "category": "Handbag",
+    "image": "assets/img/tas4.jpg",
+    "description": "Bahan premium, elegan."
+  },
+  {
+    "id": 5,
+    "name": "Tas Bahu Casual",
+    "price": 32000,
+    "category": "Shoulder Bag",
+    "image": "assets/img/tas5.jpg",
+    "description": "Cocok untuk daily use."
+  },
+  {
+    "id": 6,
+    "name": "Tas Mini Korean Chic",
+    "price": 37000,
+    "category": "Mini Bag",
+    "image": "assets/img/tas6.jpg",
+    "description": "Trendy dan kekinian."
+  },
+  {
+    "id": 7,
+    "name": "Tas Tote Canvas",
+    "price": 29000,
+    "category": "Tote Bag",
+    "image": "assets/img/tas7.jpg",
+    "description": "Ringan dan simpel."
+  },
+  {
+    "id": 8,
+    "name": "Tas Pesta Glitter",
+    "price": 34000,
+    "category": "Party Bag",
+    "image": "assets/img/tas8.jpg",
+    "description": "Cocok untuk acara malam."
+  },
+  {
+    "id": 9,
+    "name": "Tas Ransel Wanita",
+    "price": 44000,
+    "category": "Backpack",
+    "image": "assets/img/tas9.jpg",
+    "description": "Nyaman untuk aktivitas."
+  },
+  {
+    "id": 10,
+    "name": "Tas Selempang Mini Cute",
+    "price": 45000,
+    "category": "Selempang",
+    "image": "assets/img/tas10.jpg",
+    "description": "Imut dan ringan."
+  },
+  {
+    "id": 11,
+    "name": "Tas Fashion Elegant Bag",
+    "price": 33000,
+    "category": "Handbag",
+    "image": "assets/img/tas11.jpg",
+    "description": "Stylish dan modern."
+  }
+]

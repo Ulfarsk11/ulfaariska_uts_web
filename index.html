@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Toko Tas wanita syahla</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- CEK LOGIN (PINDAH KE HEAD BIAR LEBIH AMAN) -->
+  <script>
+    let user = JSON.parse(localStorage.getItem("currentUser"));
+    if (!user) {
+      window.location.href = "login.html";
+    }
+  </script>
+</head>
+
+<body class="bg-pink-50">
+
+<!-- Navbar -->
+<nav class="bg-pink-300 p-4 flex justify-between items-center">
+  <h1 class="text-white font-bold text-xl">syahla Bag Shop</h1>
+  
+  <div class="flex items-center gap-4">
+    <span class="text-white text-sm" id="username"></span>
+    <a href="cart.html" class="text-white">Cart</a>
+    <a href="orders.html" class="text-white">Orders</a>
+    <button onclick="logout()" class="bg-white text-pink-400 px-2 py-1 rounded">
+      Logout
+    </button>
+  </div>
+</nav>
+
+<!-- Search -->
+<div class="p-4">
+  <input type="text" id="search" placeholder="Cari tas..."
+    class="w-full p-2 border rounded">
+</div>
+
+<!-- Product -->
+<div id="product-list" class="grid grid-cols-2 md:grid-cols-3 gap-4 p-4"></div>
+
+<script>
+  // TAMPILKAN NAMA USER (AMAN KARENA SUDAH CEK LOGIN)
+  document.getElementById("username").innerText = "Hi, " + user.name;
+
+  // LOGOUT
+  function logout() {
+    localStorage.removeItem("currentUser");
+    window.location.href = "login.html";
+  }
+</script>
+
+<script src="js/main.js"></script>
+</body>
+</html>

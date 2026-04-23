@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Checkout</title>
+
+  <!-- DARK MODE CONFIG -->
+  <script>
+    tailwind.config = {
+      darkMode: 'class'
+    }
+  </script>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- CEK LOGIN + LOAD DARK MODE -->
+  <script>
+    let user = JSON.parse(localStorage.getItem("currentUser"));
+
+    if (!user) {
+      window.location.href = "login.html";
+    }
+
+    if (localStorage.getItem("theme") === "dark") {
+      document.documentElement.classList.add("dark");
+    }
+  </script>
+</head>
+
+<body class="bg-pink-50 dark:bg-gray-900 transition">
+
+<!-- Navbar -->
+<nav class="bg-pink-300 dark:bg-gray-800 p-4 flex justify-between items-center">
+  <h1 class="text-white font-bold text-lg">Checkout</h1>
+
+  <div class="flex items-center gap-4">
+    <a href="cart.html" class="text-white">Kembali</a>
+
+    <!-- DARK MODE -->
+    <button onclick="toggleDarkMode()" 
+      class="bg-white text-pink-400 px-2 py-1 rounded">
+      🌙
+    </button>
+
+    <!-- LOGOUT -->
+    <button onclick="logout()" 
+      class="bg-white text-pink-400 px-2 py-1 rounded">
+      Logout
+    </button>
+  </div>
+</nav>
+
+<!-- FORM -->
+<div class="p-4 max-w-md mx-auto">
+
+  <div class="bg-white dark:bg-gray-800 p-4 rounded shadow 
+              transition transform hover:scale-[1.01]">
+
+    <h2 class="text-lg font-bold mb-3 text-black dark:text-white">
+      Data Pengiriman
+    </h2>
+
+    <input id="name" placeholder="Nama"
+      class="w-full mb-2 p-2 border rounded">
+
+    <input id="phone" placeholder="No HP"
+      class="w-full mb-2 p-2 border rounded">
+
+    <textarea id="address" placeholder="Alamat"
+      class="w-full mb-2 p-2 border rounded"></textarea>
+
+    <button onclick="checkout()"
+      class="bg-pink-400 text-white w-full py-2 rounded 
+             hover:bg-pink-500 active:scale-95 transition">
+      Checkout Sekarang
+    </button>
+
+  </div>
+
+</div>
+
+<script src="js/order.js"></script>
+
+<script>
+  // LOGOUT
+  function logout() {
+    localStorage.removeItem("currentUser");
+    window.location.href = "login.html";
+  }
+
+  // DARK MODE
+  function toggleDarkMode() {
+    document.documentElement.classList.toggle("dark");
+
+    if (document.documentElement.classList.contains("dark")) {
+      localStorage.setItem("theme", "dark");
+    } else {
+      localStorage.setItem("theme", "light");
+    }
+  }
+</script>
+
+</body>
+</html>
